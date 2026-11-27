@@ -52,9 +52,10 @@ STORIES = [
          title="Kyiv warns of a big Russian grid attack",
          deck="Zelenskyy said Moscow is set to strike power, gas and rail as winter bites.",
          scene="grid", flag="ua", lat=50.45, lon=30.5),
+    # S6: kingmaker in title; deck capped at 2 lines (draw_sec drops line 3).
     dict(n=6, kind="sec", region="Oceania", date="27 NOV", place="WELLINGTON",
          badge="CONFIRMED", src="REUTERS",
-         title="NZ hung: 65 of 130, one short",
+         title="NZ hung: Wong's Opportunity kingmaker",
          deck="National 40, Labour 36. Hamilton East 173, Wairarapa 81, Bays 1,610 flipped.",
          scene="vote", flag="nz", lat=-41.3, lon=174.8),
     dict(n=7, kind="sec", region="Asia-Pacific", date="26 NOV", place="BANGKOK",
