@@ -38,8 +38,8 @@ STORIES = [
          scene="drone", flag="kw", lat=29.3, lon=47.9),
     dict(n=3, kind="lead", region="Europe", date="26-27 NOV", place="BRUSSELS",
          badge="CONFIRMED", src="AP",
-         title="EU budget and Ukraine loan talks stall",
-         deck="Leaders split on a EUR 1,582bn budget and a EUR 45bn loan for Kyiv. Day two in Brussels may break the ice.",
+         title="EU summit fails to agree on budget and Ukraine loan",
+         deck="After 12+ hours, no deal on the budget or a EUR 45bn loan for Ukraine. Talks resume 17-18 Dec.",
          scene="summit", flag="eu", lat=50.8, lon=4.4),
     # ---- 10 secondary ----
     dict(n=4, kind="sec", region="Middle East", date="26 NOV", place="GAZA",
@@ -53,9 +53,9 @@ STORIES = [
          deck="Zelenskyy said Moscow is set to strike power, gas and rail as winter bites.",
          scene="grid", flag="ua", lat=50.45, lon=30.5),
     dict(n=6, kind="sec", region="Oceania", date="27 NOV", place="WELLINGTON",
-         badge="FORECAST", src="REUTERS",
-         title="New Zealand counts its final votes",
-         deck="About 400,000 special votes decide if the National bloc keeps its edge.",
+         badge="CONFIRMED", src="REUTERS",
+         title="NZ hung: 65 of 130, one short",
+         deck="National 40, Labour 36. Hamilton East 173, Wairarapa 81, Bays 1,610 flipped.",
          scene="vote", flag="nz", lat=-41.3, lon=174.8),
     dict(n=7, kind="sec", region="Asia-Pacific", date="26 NOV", place="BANGKOK",
          badge="CONFIRMED", src="AP",
@@ -77,10 +77,10 @@ STORIES = [
          title="UK net migration falls to 77,000",
          deck="Arrivals minus departures hit the lowest since 1997, official data show.",
          scene="migration", flag="uk", lat=51.5, lon=-0.12),
-    dict(n=11, kind="sec", region="Asia-Pacific", date="26 NOV", place="BOGOR",
-         badge="CONFIRMED", src="REUTERS",
-         title="Thirteen dead in flooded Bogor gold mine",
-         deck="Rain swamped two illegal pits 100 metres deep. Thirteen are still trapped.",
+    dict(n=11, kind="sec", region="Asia-Pacific", date="27 NOV", place="BOGOR",
+         badge="CONFIRMED", src="DETIK",
+         title="Bogor's 13 miners identified, returned",
+         deck="All 13 identified and handed to families. Search goes on for 13 more.",
          scene="mine", flag="id", lat=-6.6, lon=106.7),
     dict(n=12, kind="sec", region="Americas", date="27 NOV", place="UNITED STATES",
          badge="FORECAST", src="ADOBE",
@@ -166,9 +166,9 @@ STORIES = [
 
 UTC_SLOTS = [
     ("~00:00 UTC", "Nor'easter outages peak: 730,000+ out"),
-    ("01:00 UTC", "NZ final vote count due in Wellington"),
+    ("01:00 UTC", "NZ final results out in Wellington"),
     ("MORNING", "Islamabad defence talks open, day 1"),
-    ("MORNING", "EU summit day 2 in Brussels"),
+    ("MORNING", "EU summit ends with no deal; day 2 cancelled"),
     ("AFTERNOON", "Black Friday shopping peaks in the US"),
     ("EVENING", "First EPA lab results due in Iowa"),
     ("EVENING", "Nor'easter weakens off US coast"),
@@ -179,7 +179,7 @@ NUMBERS = [
     ("12,021", "Confirmed Ebola cases in DR Congo"),
     ("77,000", "UK net migration, year to June 2026"),
     ("US$12.9bn", "Forecast US online Black Friday sales"),
-    ("400,000", "Special votes in NZ final count"),
+    ("65 of 130", "Seats for the National-led bloc, one short of 66"),
     ("168", "Killed in Hong Kong fire of 26 Nov 2025"),
 ]
 
@@ -188,6 +188,7 @@ DATECHECK = [
     ("Spain by-elections SUN 29 NOV", "OPEC+ ministers meet SUN 29 NOV"),
     ("Cyber Monday MON 30 NOV", "Estonia closes Russia crossings 1 DEC"),
     ("Serbia presidential vote 27 DEC", "Guinea-Bissau vote NOV 2028"),
+    ("NZ recount deadline 2 DEC", "EU leaders reconvene 17-18 DEC"),
 ]
 
 REGION_ORDER = ["Asia-Pacific", "Europe", "Americas", "Middle East", "Africa", "Oceania"]
